@@ -1,10 +1,10 @@
 name: kube-state-metrics
-apiVersion: v2
-version: 9.1.0
 dependencies:
-- repository: https://prometheus-community.github.io/helm-charts
+- version: 9.1.1
+  repository: https://prometheus-community.github.io/helm-charts
   name: kube-state-metrics
-  version: 9.1.0
+version: 9.1.1
 type: application
+apiVersion: v2
 
 
