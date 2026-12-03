@@ -1,11 +1,11 @@
 appVersion: v2.4.13
-version: 10.20.2
-type: application
+apiVersion: v2
 dependencies:
 - name: argo-cd
-  version: 10.20.2
+  version: 10.20.4
   repository: https://argoproj.github.io/argo-helm
-apiVersion: v2
 name: argocd
+type: application
+version: 10.20.4
 
 
