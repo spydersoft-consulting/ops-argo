@@ -301,3 +301,28 @@ spec:
     - group: ""
       kind: NetworkPolicy
 ---
+apiVersion: argoproj.io/v1alpha1
+kind: AppProject
+metadata:
+  name: homelens-apps
+  namespace: argo
+  finalizers:
+    - resources-finalizer.argocd.argoproj.io
+spec:
+  description: HomeLens Applications
+  sourceRepos:
+    - "*"
+  destinations:
+    - namespace: homelens-test
+      server: https://cp-nonproduction.gerega.net:6443
+  clusterResourceWhitelist:
+    - group: ""
+      kind: Namespace
+  namespaceResourceBlacklist:
+    - group: ""
+      kind: ResourceQuota
+    - group: ""
+      kind: LimitRange
+    - group: ""
+      kind: NetworkPolicy
+---
