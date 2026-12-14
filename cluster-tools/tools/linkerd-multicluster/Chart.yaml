@@ -1,11 +1,11 @@
+appVersion: edge-26.5.1
+version: 2026.12.3
+dependencies:
+- name: linkerd-multicluster
+  version: 2026.12.3
+  repository: https://helm.linkerd.io/edge
 apiVersion: v2
 type: application
 name: linkerd-multicluster
-version: 2026.12.1
-appVersion: edge-26.5.1
-dependencies:
-- name: linkerd-multicluster
-  repository: https://helm.linkerd.io/edge
-  version: 2026.12.1
 
 

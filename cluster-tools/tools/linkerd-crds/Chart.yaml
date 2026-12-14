@@ -1,11 +1,11 @@
+appVersion: 2025.5.2
+version: 2026.12.3
+dependencies:
+- name: linkerd-crds
+  version: 2026.12.3
+  repository: https://helm.linkerd.io/edge
 apiVersion: v2
 type: application
 name: linkerd-crds
-version: 2026.12.1
-appVersion: 2025.5.2
-dependencies:
-- name: linkerd-crds
-  repository: https://helm.linkerd.io/edge
-  version: 2026.12.1
 
 
