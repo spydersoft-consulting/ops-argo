@@ -1,11 +1,11 @@
 appVersion: v1.9.1
-apiVersion: v2
-version: 1.16.1
-dependencies:
-- repository: https://grafana.github.io/helm-charts
-  version: 1.16.1
-  name: alloy
-type: application
 name: grafana-alloy
+apiVersion: v2
+dependencies:
+- version: 1.17.0
+  name: alloy
+  repository: https://grafana.github.io/helm-charts
+type: application
+version: 1.17.0
 
 
