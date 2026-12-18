@@ -1,11 +1,11 @@
-appVersion: edge-25.5.2
-version: 2026.12.3
-dependencies:
-- name: linkerd-viz
-  version: 2026.12.3
-  repository: https://helm.linkerd.io/edge
-apiVersion: v2
 type: application
+appVersion: edge-25.5.2
+apiVersion: v2
 name: linkerd-viz
+dependencies:
+- version: 2026.12.4
+  name: linkerd-viz
+  repository: https://helm.linkerd.io/edge
+version: 2026.12.4
 
 
